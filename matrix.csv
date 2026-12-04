@@ -1,0 +1,14 @@
+dimension,best_public_option,cain_42,who_is_ahead
+MCP routing catalog OAuth/OIDC,agentgateway; ToolHive; Kong AI Gateway,no catalog no OAuth/OIDC default-deny allowlist,them
+per-tool and per-argument policy,agentgateway CEL; ToolHive Cedar,scope and parameter checks in action evaluation; no policy language,them
+container isolation and supply chain,Docker MCP Gateway; ToolHive,process boundary; sandbox exists but not the gateway,them
+single-use permit per action,not documented as standard in MCP gateways,JIT capability single-use bound to action and params,CAIN niche
+offline-verifiable per-action governance receipt,Sigstore/in-toto cover artifacts not per-action governance,Ed25519 chain Merkle seal offline verifier,CAIN niche
+Byzantine-notarized evidence,CometBFT; HotStuff; Hyperledger Fabric,3-of-4 PBFT of evidence heads,them on maturity CAIN on fit
+governed shared memory with no authority,Mem0; Zep; Letta; Cognee,signed chained tenant-scoped authority firewall key erasure,them on scale CAIN on authority model
+external intelligence benchmarks,ARC-AGI-2/3; METR; SWE-bench; tau2-bench,none; E123 unranked; METR suite not run,them decisively
+enterprise identity OIDC/SCIM/SSO,Zenity; Noma; Pillar; Kong; ToolHive,not implemented,them
+scale and multi-tenancy,managed platforms thousands of agents,4 validators single host SQLite,them
+compliance certifications,Zep SOC2 HIPAA GDPR; IBM FedRAMP; OneTrust SOC2 ISO27001,none,them
+third-party audit and external review,large vendors and labs,0 external attestations,them
+price transparency,IBM publishes price list; most do not,catalogue price proposals public,CAIN marginal

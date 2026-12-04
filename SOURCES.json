@@ -1,0 +1,24 @@
+{
+  "accessed": "2026-12-04",
+  "policy": "Public documentation only. Secondary comparisons are marked. 'Not documented' means we could not find it publicly, not that the vendor lacks it.",
+  "sources": [
+    {"id": "S01", "type": "secondary", "title": "agentgateway vs Docker MCP Gateway comparison", "url": "https://faun.dev/toolbox/agentgateway-vs-docker-mcp-gateway"},
+    {"id": "S02", "type": "secondary", "title": "MCP Gateway Comparison 2026 (agentgateway, ToolHive, Obot, Lasso, Kong, AgentCore)", "url": "https://vdf.ai/blog/mcp-gateway-comparison"},
+    {"id": "S03", "type": "secondary", "title": "Open-Source MCP Gateways Compared: 9 Projects, November 2026", "url": "https://corpoagents.com/en/articles/open-source-mcp-gateway-comparison"},
+    {"id": "S04", "type": "secondary", "title": "Zenity vs Noma vs Pillar Security: 2026 comparison", "url": "https://agentopsguide.com/zenity-vs-noma-vs-pillar-security"},
+    {"id": "S05", "type": "secondary", "title": "AI agent security platforms compared (2026)", "url": "https://arcjet.com/compare/ai-agent-security-platforms"},
+    {"id": "S06", "type": "secondary", "title": "Best AI Governance Tools 2026: 8 scored for the EU AI Act", "url": "https://technovapartners.com/en/insights/best-ai-governance-tools-2026"},
+    {"id": "S07", "type": "secondary", "title": "Credo AI vs IBM watsonx.governance (2026)", "url": "https://aicompliancevendors.com/compare/credo-ai-vs-ibm-watsonx-governance"},
+    {"id": "S08", "type": "secondary", "title": "Mem0 vs Zep vs Letta vs Cognee, 2026", "url": "https://www.opensourceaireview.com/blog/mem0-vs-zep-vs-letta-vs-cognee-2026"},
+    {"id": "S09", "type": "secondary", "title": "Agent Memory 2026: Mem0, Letta and Zep compared", "url": "https://www.innobu.com/en/articles/agent-memory-2026-mem0-letta-zep-hermes-openclaude-comparison.html"},
+    {"id": "S10", "type": "primary", "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents", "url": "https://arxiv.org/html/2505.22954v3"},
+    {"id": "S11", "type": "secondary", "title": "Recursive Self-Improvement in 2026: The Evidence", "url": "https://www.pelles.ai/blog/recursive-self-improvement-state-of-the-evidence"},
+    {"id": "S12", "type": "secondary", "title": "METR Time Horizons 2026", "url": "https://o-mega.ai/articles/metr-time-horizons-2026-how-long-ai-agents-can-work-alone"},
+    {"id": "S13", "type": "secondary", "title": "ARC-AGI-2 leaderboard snapshot", "url": "https://benchlm.ai/benchmarks/arc-agi-2"},
+    {"id": "S14", "type": "secondary", "title": "SWE-bench Verified leaderboard 2026", "url": "https://leaderboard.steel.dev/leaderboards/swe-bench-verified"},
+    {"id": "S15", "type": "secondary", "title": "Tendermint vs HotStuff BFT comparison", "url": "https://chainscorelabs.com/comparisons/layer-1-monolithic-vs-modular-chains/consensus-designs/tendermint-vs-hotstuff-bft-consensus"},
+    {"id": "S16", "type": "primary", "title": "CometBFT repository and documentation", "url": "https://github.com/cometbft/cometbft"},
+    {"id": "S17", "type": "secondary", "title": "Hyperledger Fabric vs Tendermint", "url": "https://stackshare.io/stackups/hyperledger-fabric-vs-tendermint"},
+    {"id": "S18", "type": "primary", "title": "deepset/prompt-injections dataset (Apache-2.0)", "url": "https://huggingface.co/datasets/deepset/prompt-injections"}
+  ]
+}
